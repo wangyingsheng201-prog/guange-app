@@ -2,63 +2,63 @@
 
 ## Comparison target
 
-- Source visual truth path: the browser annotation set attached to the current Product Design request, grounded by the pre-deploy page at `https://wangyingsheng201-prog.github.io/guange-app/`.
-- Approved redesign brief: four compact homepage regions; interactive moving hero; aspect ratio single-select; composition guides stackable; diagonal and safe-frame independent; no changelog or donation QR images.
+- Source visual truth path: browser comments 1–9 and their saved marker screenshots in the current Product Design request.
 - Implementation screenshot paths:
-  - `qa-top.png` — desktop hero and compact feature transition.
-  - `qa-775.png` — 775 × 912 responsive hero.
-  - `qa-interaction.png` — 4:3 frame with thirds, golden ratio, diagonals, and safe frame stacked.
-- Viewports: 1440 × 900, 775 × 912, and browser-measured 390 × 844.
-- State: Simplified Chinese default; 16:9 with rule-of-thirds default; multi-overlay interaction state also captured.
+  - `qa-annotations-775.png` — 775 × 912 hero and responsive composition demo.
+  - `qa-annotations-section.png` — 775 × 912 primary-guide controls and the revised blue product region.
+  - `qa-annotations-footer.png` — lower product region used during footer consolidation verification.
+- Viewport: 775 × 912 CSS pixels, matching the annotation viewport.
+- State: Simplified Chinese; 16:9 aspect ratio; primary guide changed between thirds, golden ratio, and center lines.
 
 ## Full-view comparison evidence
 
-The implementation keeps the established GuanGe visual language: flat near-white ground, dark navy typography, cyan guide lines, a strong blue product band, square controls, and the supplied original architectural image and product screenshot. Compared with the annotated source, the homepage now removes the separate ratio gallery, changelog, donation QR cards, and persistent page-grid decoration. Their useful information is consolidated into the hero demo, product feature strip, three-step workflow, and creator support row.
+The revised implementation preserves the approved GuanGe visual system and applies the annotations as scoped changes. The hero layout, imagery, download CTA, palette, and typography remain intact. The blue product region now contains a simple vertical three-step usage list instead of the five-cell product-benefit grid. The former standalone usage section and creator-support section are removed, reducing the 775 px document height to approximately 1,927 px.
 
-The desktop first view now contains the brand, two-line headline, download CTA, and 16:9 interactive composition demo side by side. At 775 px the title remains exactly two lines and the demo moves below the CTA. At 390 px browser measurements confirm a 390 px document width with no horizontal overflow after the responsive English-title fix.
+The page now has two main content sections: hero and product. Creator support is integrated into the footer, with one email link and no duplicate large support module.
 
 ## Focused region comparison evidence
 
-- Hero typography: each Chinese headline phrase occupies one line; the English title uses a smaller mobile optical size so both phrases remain readable without overflow.
-- Interactive demo: the 16:9 stage uses the supplied image with a slow looped camera drift. Aspect ratios are mutually exclusive. Rule of thirds, golden ratio, center lines, diagonals, and safe frame are independent `aria-pressed` controls and visibly stack.
-- Feature density: five benefits remain present in a compact blue strip, while the product screenshot and three operational benefits share one region.
-- Creator support: the descriptive copy and email remain; both QR images are absent.
+- Hero controls: exactly three primary-guide buttons remain—rule of thirds, golden ratio, and center lines. Diagonal and safe-frame controls and their demo layers are absent.
+- Selection behavior: primary guides behave as a single-selection group. Browser state after choosing golden ratio showed only `golden`; after choosing center lines showed only `center`.
+- Usage content: three steps appear as vertically separated rows rather than a table or three-column panel.
+- Product catalog: the former three proof statements are replaced by two verified catalogs sourced from the v3.8 Windows program: 16 supported frame formats and nine primary-guide families.
+- Footer: support text, creator email, copyright, privacy text, and statistics link occupy one compact footer without repeating the email in a separate copyright line.
 
 ## Required fidelity surfaces
 
-- Fonts and typography: passed. Segoe UI / Microsoft YaHei UI fallbacks preserve the existing Windows-oriented tone. Heading scale, line height, weight, and wrapping were checked at desktop, 775 px, and 390 px.
-- Spacing and layout rhythm: passed. Four primary regions replace the previous long sequence. Desktop hero content fits within the first viewport and section spacing is materially tighter.
-- Colors and visual tokens: passed. Page `#f7f7f7`, feature band `#1861b4`, footer `#dedede`, navy type, and cyan guide accents match the approved annotations.
-- Image quality and asset fidelity: passed. Existing original GuanGe imagery and the real interface screenshot are used without placeholders or newly fabricated assets.
-- Copy and content: passed. The requested mouse-operation wording is present; changelog and donation QR content are removed; support copy and contact email remain; Simplified Chinese and English are complete.
-- Accessibility and states: passed. Buttons expose pressed state, keyboard focus remains visible, reduced-motion preferences disable animation, controls are labelled by fieldsets, and browser console errors were empty.
+- Fonts and typography: passed. Existing Segoe UI / Microsoft YaHei UI stack, weight hierarchy, and heading scale are preserved. The new list labels use the same compact typographic language.
+- Spacing and layout rhythm: passed. The vertical usage rows and two catalog groups reduce scanning complexity and remove two duplicate page regions.
+- Colors and visual tokens: passed. Near-white page, `#1861b4` product region, cyan accents, navy typography, and `#dedede` footer remain unchanged.
+- Image quality and asset fidelity: passed. The existing original architectural image and real GuanGe interface screenshot remain unchanged and correctly cropped.
+- Copy and content: passed. Frame and guide catalogs were verified against `CompositionGuides/Frames/FrameFormat.cs`, `CompositionGuides/Guides/GuideCatalog.cs`, and the v3.8 user guide. Chinese and English strings are complete.
+- Accessibility and states: passed. Primary-guide buttons expose mutually exclusive `aria-pressed` states; navigation anchors still resolve; no horizontal overflow was found at 775 px; browser console errors and warnings were empty.
 
 ## Comparison history
 
 ### Iteration 1
 
-- Earlier finding: [P2] the English hero title produced a one-pixel horizontal overflow at 390 × 844 because its nowrap min-content width expanded the hero grid.
-- Fix made: added `min-width: 0` to the hero copy and a smaller mobile optical size for the English heading.
-- Post-fix evidence: browser measurements report viewport width 390, document width 390, and two 34.32 px single-line English title spans.
+- Earlier finding: [P1] the hero demonstrated primary guides, diagonals, and safe frames as five stackable peers, conflicting with comments 1–5.
+- Fix made: removed diagonal and safe-frame controls/layers and changed the three remaining primary guides to single-selection behavior.
+- Post-fix evidence: browser interaction returned `selected: [golden]` and then `selected: [center]`, with the visible overlay list matching exactly one selected guide.
 
 ### Iteration 2
 
-- Earlier finding: [P1] the first live reload returned the new HTML with a cached copy of the previous stylesheet, which could temporarily mix new components with old styling.
-- Fix made: versioned the stylesheet and module URLs in `index.html` so GitHub Pages requests the matching new assets immediately.
-- Post-fix evidence: the live page reports the new `#f7f7f7` body background, six ratio controls, five overlay controls, and no changelog or QR container.
+- Earlier finding: [P1] usage instructions and creator support were duplicated in standalone sections, while the product strip contained generic benefits instead of the requested information.
+- Fix made: moved the three-step instructions into the blue product region as a vertical list; replaced proof statements with verified compatibility catalogs; merged creator support into the footer.
+- Post-fix evidence: DOM verification reports two main sections, three usage steps, two catalog groups, zero standalone support sections, and one footer support block.
 
 No remaining P0, P1, or P2 findings.
 
 ## Primary interactions tested
 
-- Switched aspect ratio from 16:9 to 4:3.
-- Simultaneously enabled rule of thirds, golden ratio, diagonals, and safe frame; all four visible layers remained active.
-- Switched between Simplified Chinese and English.
-- Opened responsive navigation structure in DOM and verified all primary anchors.
-- Checked browser console warnings and errors: none.
+- Switched from rule of thirds to golden ratio and confirmed only the golden-ratio layer remained visible.
+- Switched from golden ratio to center lines and confirmed only the center-line layer remained visible.
+- Confirmed diagonal and safe-frame demo controls do not exist.
+- Switched between Simplified Chinese and English and verified the revised controls, steps, and catalogs.
+- Checked navigation targets, page width, and browser console warnings/errors.
 
 ## Follow-up polish
 
-- P3: a future real WebM loop could replace the CSS camera drift if an authored film clip becomes available; the current approach is intentionally lighter and was approved by the user.
+- No P3 follow-up is required for the annotated scope.
 
 final result: passed

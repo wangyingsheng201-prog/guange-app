@@ -8,7 +8,7 @@
     <meta property="og:title" content="观格 GuanGe · 画面构图参考助手" />
     <meta property="og:description" content="看懂一帧画面，从参考线开始。" />
     <link rel="icon" href="./assets/guange-icon.png" />
-    <link rel="stylesheet" href="./styles.css?v=20260718-2" />
+    <link rel="stylesheet" href="./styles.css?v=20260718-3" />
     <title>观格 GuanGe · 画面构图参考助手</title>
   </head>
   <body>
@@ -59,8 +59,6 @@
                 <i class="vertical one"></i><i class="vertical two"></i><i class="horizontal one"></i><i class="horizontal two"></i>
               </div>
               <div class="overlay overlay-center" data-layer="center" aria-hidden="true"><i class="vertical"></i><i class="horizontal"></i></div>
-              <div class="overlay overlay-diagonal" data-layer="diagonal" aria-hidden="true"><i></i><i></i></div>
-              <div class="overlay overlay-safe" data-layer="safe" aria-hidden="true"><i></i></div>
             </div>
             <span class="demo-badge"><b data-demo-ratio>16:9</b><span data-i18n="livePreview">实时演示</span></span>
           </div>
@@ -78,13 +76,11 @@
               </div>
             </fieldset>
             <fieldset class="control-row">
-              <legend data-i18n="compositionGuides">构图参考线（可叠加）</legend>
+              <legend data-i18n="compositionGuides">主构图线</legend>
               <div>
                 <button type="button" data-overlay="thirds" aria-pressed="true" class="is-selected" data-i18n="thirds">九宫格</button>
                 <button type="button" data-overlay="golden" aria-pressed="false" data-i18n="golden">黄金分割</button>
                 <button type="button" data-overlay="center" aria-pressed="false" data-i18n="centerLine">中心线</button>
-                <button type="button" data-overlay="diagonal" aria-pressed="false" data-i18n="diagonal">对角线</button>
-                <button type="button" data-overlay="safe" aria-pressed="false" data-i18n="safeFrame">安全框</button>
               </div>
             </fieldset>
           </div>
@@ -101,57 +97,47 @@
             <p data-i18n="proofBody">简洁直观的界面，专注于提供准确的构图参考与画幅预览。</p>
           </div>
 
-          <div class="feature-strip" aria-label="Product benefits">
-            <div><b>01</b><strong data-i18n="feature1Title">多种画幅</strong><span data-i18n="feature1Body">覆盖电影与常见屏幕比例</span></div>
-            <div><b>02</b><strong data-i18n="feature2Title">专业参考线</strong><span data-i18n="feature2Body">多种构图辅助线自由叠加</span></div>
-            <div><b>03</b><strong data-i18n="feature3Title">高度自定义</strong><span data-i18n="feature3Body">颜色、粗细、透明度可调</span></div>
-            <div><b>04</b><strong data-i18n="feature4Title">高效快捷键</strong><span data-i18n="feature4Body">轮巡切换，不打断分析</span></div>
-            <div><b>05</b><strong data-i18n="feature5Title">便携免安装</strong><span data-i18n="feature5Body">解压即用，删除即卸载</span></div>
+          <div id="how" class="usage-block">
+            <p class="usage-label" data-i18n="howLabel">使用方法</p>
+            <ol class="usage-list">
+              <li><span>01</span><strong data-i18n="step1Title">下载并解压</strong><p data-i18n="step1Body">无需安装，不写入多余系统组件。</p></li>
+              <li><span>02</span><strong data-i18n="step2Title">选择参考线</strong><p data-i18n="step2Body">选择画幅和主构图线，并按需开启对角线与安全框。</p></li>
+              <li><span>03</span><strong data-i18n="step3Title">播放并分析</strong><p data-i18n="step3Body">正常操作播放器，随时截取带参考线的画面。</p></li>
+            </ol>
           </div>
 
           <div class="product-proof">
             <figure class="interface-frame">
               <img src="./assets/guange-interface.png" alt="GuanGe composition guide control panel" loading="lazy" />
             </figure>
-            <ul class="proof-list">
-              <li><span>01</span><strong data-i18n="proof1">参考线置顶显示，不影响鼠标正常操作</strong></li>
-              <li><span>02</span><strong data-i18n="proof2">自定义全局快捷键与截图目录</strong></li>
-              <li><span>03</span><strong data-i18n="proof3">截图包含画面和全部构图辅助线</strong></li>
-            </ul>
+            <div class="product-catalog">
+              <div class="catalog-group">
+                <h3 data-i18n="supportedFramesLabel">支持画幅</h3>
+                <p data-i18n="supportedFramesList">全屏、16:9、9:16、4:3、3:4、4:5、2:3、3:2、5:4、16:10、1:1、1.85:1、2:1、21:9、2.35:1、2.39:1</p>
+              </div>
+              <div class="catalog-group">
+                <h3 data-i18n="supportedGuidesLabel">支持主构图线</h3>
+                <p data-i18n="supportedGuidesList">九宫格（三分法）、二等分、四等分、五分法、黄金分割、中心十字、黄金三角、黄金螺旋、动态对称</p>
+              </div>
+            </div>
           </div>
-        </div>
-      </section>
-
-      <section id="how" class="workflow section-shell">
-        <div class="workflow-heading">
-          <p class="section-label" data-i18n="howLabel">使用方法</p>
-          <h2 data-i18n="howTitle">三步开始拆解画面。</h2>
-        </div>
-        <ol>
-          <li><span>01</span><div><strong data-i18n="step1Title">下载并解压</strong><p data-i18n="step1Body">无需安装，不写入多余系统组件。</p></div></li>
-          <li><span>02</span><div><strong data-i18n="step2Title">选择参考线</strong><p data-i18n="step2Body">组合画幅、构图线、安全框和对角线。</p></div></li>
-          <li><span>03</span><div><strong data-i18n="step3Title">播放并分析</strong><p data-i18n="step3Body">正常操作播放器，随时截取带参考线的画面。</p></div></li>
-        </ol>
-      </section>
-
-      <section id="support" class="support-section">
-        <div class="section-shell support-inner">
-          <div>
-            <p class="section-label" data-i18n="supportLabel">支持作者</p>
-            <h2 data-i18n="supportTitle">如果观格帮助到了你。</h2>
-          </div>
-          <p data-i18n="supportBody">观格永久免费。你的赞赏会支持它继续更新，也欢迎把意见和建议告诉 Phily。</p>
-          <a class="email-link" href="mailto:xingheyaoshi@163.com">xingheyaoshi@163.com</a>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
+    <footer id="support" class="site-footer">
       <div class="brand footer-brand"><img src="./assets/guange-icon.png" alt="" width="32" height="32" /><span><strong>观格</strong> GuanGe</span></div>
-      <p>© 2026 Phily · <a href="mailto:xingheyaoshi@163.com">xingheyaoshi@163.com</a></p>
-      <p><span data-i18n="privacy">仅记录匿名访问量与下载次数，不收集个人资料。</span> <a href="https://github.com/wangyingsheng201-prog/guange-app/graphs/traffic" target="_blank" rel="noopener" data-i18n="stats">查看统计</a></p>
+      <div class="footer-support">
+        <strong data-i18n="supportLabel">支持作者</strong>
+        <p data-i18n="supportBody">观格永久免费。你的赞赏会支持它继续更新，也欢迎把意见和建议告诉 Phily。</p>
+        <a href="mailto:xingheyaoshi@163.com">xingheyaoshi@163.com</a>
+      </div>
+      <div class="footer-meta">
+        <p>© 2026 Phily</p>
+        <p><span data-i18n="privacy">仅记录匿名访问量与下载次数，不收集个人资料。</span> <a href="https://github.com/wangyingsheng201-prog/guange-app/graphs/traffic" target="_blank" rel="noopener" data-i18n="stats">查看统计</a></p>
+      </div>
     </footer>
 
-    <script type="module" src="./app.js?v=20260718-2"></script>
+    <script type="module" src="./app.js?v=20260718-3"></script>
   </body>
 </html>

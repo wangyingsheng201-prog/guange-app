@@ -3,28 +3,26 @@ const copy = {
     skip: "跳到主要内容", menu: "菜单", navFeatures: "功能", navHow: "使用方法", navSupport: "支持作者",
     productType: "画面构图参考助手", heroTitle: "<span>看懂一帧画面，</span><span>从参考线开始。</span>", heroLead: "为电影分析、摄影练习与视频创作而设计。",
     download: "免费下载 Windows 版", portable: "便携 ZIP · 无需安装 · 删除即卸载", freeBy: "免费使用 · 由 Phily 创作",
-    livePreview: "实时演示", aspectRatio: "画幅比例", compositionGuides: "构图参考线（可叠加）", thirds: "九宫格", golden: "黄金分割", centerLine: "中心线", diagonal: "对角线", safeFrame: "安全框",
-    feature1Title: "多种画幅", feature1Body: "覆盖电影与常见屏幕比例", feature2Title: "专业参考线", feature2Body: "多种构图辅助线自由叠加",
-    feature3Title: "高度自定义", feature3Body: "颜色、粗细、透明度可调", feature4Title: "高效快捷键", feature4Body: "轮巡切换，不打断分析", feature5Title: "便携免安装", feature5Body: "解压即用，删除即卸载",
+    livePreview: "实时演示", aspectRatio: "画幅比例", compositionGuides: "主构图线", thirds: "九宫格", golden: "黄金分割", centerLine: "中心线",
     productShot: "产品实拍", proofTitle: "轻盈的工具，可靠的参考。", proofBody: "简洁直观的界面，专注于提供准确的构图参考与画幅预览。",
-    proof1: "参考线置顶显示，不影响鼠标正常操作", proof2: "自定义全局快捷键与截图目录", proof3: "截图包含画面和全部构图辅助线",
-    howLabel: "使用方法", howTitle: "三步开始拆解画面。", step1Title: "下载并解压", step1Body: "无需安装，不写入多余系统组件。",
-    step2Title: "选择参考线", step2Body: "组合画幅、构图线、安全框和对角线。", step3Title: "播放并分析", step3Body: "正常操作播放器，随时截取带参考线的画面。",
-    supportLabel: "支持作者", supportTitle: "如果观格帮助到了你。", supportBody: "观格永久免费。你的赞赏会支持它继续更新，也欢迎把意见和建议告诉 Phily。",
+    supportedFramesLabel: "支持画幅", supportedFramesList: "全屏、16:9、9:16、4:3、3:4、4:5、2:3、3:2、5:4、16:10、1:1、1.85:1、2:1、21:9、2.35:1、2.39:1",
+    supportedGuidesLabel: "支持主构图线", supportedGuidesList: "九宫格（三分法）、二等分、四等分、五分法、黄金分割、中心十字、黄金三角、黄金螺旋、动态对称",
+    howLabel: "使用方法", step1Title: "下载并解压", step1Body: "无需安装，不写入多余系统组件。",
+    step2Title: "选择参考线", step2Body: "选择画幅和主构图线，并按需开启对角线与安全框。", step3Title: "播放并分析", step3Body: "正常操作播放器，随时截取带参考线的画面。",
+    supportLabel: "支持作者", supportBody: "观格永久免费。你的赞赏会支持它继续更新，也欢迎把意见和建议告诉 Phily。",
     privacy: "仅记录匿名访问量与下载次数，不收集个人资料。", stats: "查看统计"
   },
   "en-US": {
     skip: "Skip to content", menu: "Menu", navFeatures: "Features", navHow: "How it works", navSupport: "Support",
     productType: "Composition Guide Assistant", heroTitle: "<span>Read every frame.</span><span>Start with the guides.</span>", heroLead: "Built for film analysis, photography practice, and video creation.",
     download: "Download for Windows", portable: "Portable ZIP · No installer · Remove anytime", freeBy: "Free to use · Created by Phily",
-    livePreview: "Live demo", aspectRatio: "Aspect ratio", compositionGuides: "Guide overlays (stackable)", thirds: "Rule of Thirds", golden: "Golden Ratio", centerLine: "Center Lines", diagonal: "Diagonals", safeFrame: "Safe Frame",
-    feature1Title: "Flexible Frames", feature1Body: "Cinema and everyday screen ratios", feature2Title: "Pro Guides", feature2Body: "Stack multiple composition overlays",
-    feature3Title: "Fully Adjustable", feature3Body: "Tune color, width, and opacity", feature4Title: "Fast Hotkeys", feature4Body: "Cycle without breaking focus", feature5Title: "Truly Portable", feature5Body: "Unzip, run, and delete to remove",
+    livePreview: "Live demo", aspectRatio: "Aspect ratio", compositionGuides: "Primary guide", thirds: "Rule of Thirds", golden: "Golden Ratio", centerLine: "Center Lines",
     productShot: "Real Product", proofTitle: "A light tool. A reliable reference.", proofBody: "A clear control panel focused on accurate composition guides and aspect-ratio previews.",
-    proof1: "Always-on-top guides without interrupting normal mouse use", proof2: "Custom global hotkeys and screenshot folder", proof3: "Capture the picture together with every visible guide",
-    howLabel: "How It Works", howTitle: "Start in three steps.", step1Title: "Download & unzip", step1Body: "No installer or unnecessary system components.",
-    step2Title: "Choose your guides", step2Body: "Combine frames, guides, safe areas, and diagonals.", step3Title: "Play & analyze", step3Body: "Use your player normally and capture any guided frame.",
-    supportLabel: "Support the Creator", supportTitle: "If GuanGe helped your eye grow.", supportBody: "GuanGe stays free. Your support helps Phily keep improving it, and thoughtful feedback is always welcome.",
+    supportedFramesLabel: "Supported frames", supportedFramesList: "Full screen, 16:9, 9:16, 4:3, 3:4, 4:5, 2:3, 3:2, 5:4, 16:10, 1:1, 1.85:1, 2:1, 21:9, 2.35:1, 2.39:1",
+    supportedGuidesLabel: "Supported primary guides", supportedGuidesList: "Rule of thirds, halves, fourths, fifths, golden ratio, center cross, golden triangles, golden spirals, dynamic symmetry",
+    howLabel: "How It Works", step1Title: "Download & unzip", step1Body: "No installer or unnecessary system components.",
+    step2Title: "Choose your guides", step2Body: "Pick a frame and primary guide, then add diagonals or a safe frame when needed.", step3Title: "Play & analyze", step3Body: "Use your player normally and capture any guided frame.",
+    supportLabel: "Support the Creator", supportBody: "GuanGe stays free. Your support helps Phily keep improving it, and thoughtful feedback is always welcome.",
     privacy: "Only anonymous visits and downloads are counted. No personal data is collected.", stats: "View stats"
   }
 };
@@ -70,8 +68,10 @@ document.querySelectorAll("[data-ratio]").forEach((button) => button.addEventLis
 }));
 
 document.querySelectorAll("[data-overlay]").forEach((button) => button.addEventListener("click", () => {
-  const active = !button.classList.contains("is-selected");
-  button.classList.toggle("is-selected", active);
-  button.setAttribute("aria-pressed", String(active));
-  document.querySelector(`[data-layer="${button.dataset.overlay}"]`)?.classList.toggle("is-visible", active);
+  document.querySelectorAll("[data-overlay]").forEach((item) => {
+    const selected = item === button;
+    item.classList.toggle("is-selected", selected);
+    item.setAttribute("aria-pressed", String(selected));
+    document.querySelector(`[data-layer="${item.dataset.overlay}"]`)?.classList.toggle("is-visible", selected);
+  });
 }));
