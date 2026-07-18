@@ -2,63 +2,46 @@
 
 ## Comparison target
 
-- Source visual truth path: browser comments 1–9 and their saved marker screenshots in the current Product Design request.
-- Implementation screenshot paths:
-  - `qa-annotations-775.png` — 775 × 912 hero and responsive composition demo.
-  - `qa-annotations-section.png` — 775 × 912 primary-guide controls and the revised blue product region.
-  - `qa-annotations-footer.png` — lower product region used during footer consolidation verification.
-- Viewport: 775 × 912 CSS pixels, matching the annotation viewport.
-- State: Simplified Chinese; 16:9 aspect ratio; primary guide changed between thirds, golden ratio, and center lines.
+- Source visual truth: browser comments 1–5 and their saved marker screenshots in the current Product Design request.
+- Primary viewport: 775 × 912 CSS pixels, matching the annotation viewport.
+- State: Simplified Chinese, 16:9, rule-of-thirds guide selected.
 
-## Full-view comparison evidence
+## Focused comparison
 
-The revised implementation preserves the approved GuanGe visual system and applies the annotations as scoped changes. The hero layout, imagery, download CTA, palette, and typography remain intact. The blue product region now contains a simple vertical three-step usage list instead of the five-cell product-benefit grid. The former standalone usage section and creator-support section are removed, reducing the 775 px document height to approximately 1,927 px.
-
-The page now has two main content sections: hero and product. Creator support is integrated into the footer, with one email link and no duplicate large support module.
-
-## Focused region comparison evidence
-
-- Hero controls: exactly three primary-guide buttons remain—rule of thirds, golden ratio, and center lines. Diagonal and safe-frame controls and their demo layers are absent.
-- Selection behavior: primary guides behave as a single-selection group. Browser state after choosing golden ratio showed only `golden`; after choosing center lines showed only `center`.
-- Usage content: three steps appear as vertically separated rows rather than a table or three-column panel.
-- Product catalog: the former three proof statements are replaced by two verified catalogs sourced from the v3.8 Windows program: 16 supported frame formats and nine primary-guide families.
-- Footer: support text, creator email, copyright, privacy text, and statistics link occupy one compact footer without repeating the email in a separate copyright line.
+- Usage method: the three steps use a fixed three-column grid in the annotated viewport. All items share one row and retain equal column widths.
+- Demo badge: the copy after the active ratio is “模拟演示”; the English state reads “Simulation”.
+- Control labels: “画幅比例” and “主构图线” remain available to assistive technology as visually hidden fieldset legends, but do not occupy visible layout space.
+- Control alignment: both button groups share one horizontal row. Aspect-ratio buttons align to the left edge; primary-guide buttons align to the right edge.
+- Responsive behavior: the one-row control arrangement is preserved on narrow screens with scrolling constrained to the control component, so the page itself does not gain horizontal overflow.
 
 ## Required fidelity surfaces
 
-- Fonts and typography: passed. Existing Segoe UI / Microsoft YaHei UI stack, weight hierarchy, and heading scale are preserved. The new list labels use the same compact typographic language.
-- Spacing and layout rhythm: passed. The vertical usage rows and two catalog groups reduce scanning complexity and remove two duplicate page regions.
-- Colors and visual tokens: passed. Near-white page, `#1861b4` product region, cyan accents, navy typography, and `#dedede` footer remain unchanged.
-- Image quality and asset fidelity: passed. The existing original architectural image and real GuanGe interface screenshot remain unchanged and correctly cropped.
-- Copy and content: passed. Frame and guide catalogs were verified against `CompositionGuides/Frames/FrameFormat.cs`, `CompositionGuides/Guides/GuideCatalog.cs`, and the v3.8 user guide. Chinese and English strings are complete.
-- Accessibility and states: passed. Primary-guide buttons expose mutually exclusive `aria-pressed` states; navigation anchors still resolve; no horizontal overflow was found at 775 px; browser console errors and warnings were empty.
+- Fonts and typography: passed. Existing Segoe UI / Microsoft YaHei UI stack and established button typography are unchanged.
+- Spacing and layout rhythm: passed. The control panel is one compact row, and the usage instructions are three concise columns.
+- Colors and visual tokens: passed. Existing near-white, navy, blue, and cyan tokens are unchanged.
+- Copy and content: passed. Only the requested demo-state wording changed; Chinese and English strings remain complete.
+- Accessibility and states: passed. Fieldsets retain accessible legends, and both ratio and primary-guide controls retain mutually exclusive `aria-pressed` states.
+- Runtime quality: passed. JavaScript syntax, asset references, and the focused browser interaction checks completed without errors or warnings.
+
+## Primary interactions tested
+
+- Changed aspect ratio and confirmed the selected state and badge ratio update together.
+- Changed the primary guide and confirmed exactly one guide remains active.
+- Switched between Simplified Chinese and English and confirmed the demo badge updates.
+- Verified the two groups remain on one row at 775 px and the usage items remain in three columns.
 
 ## Comparison history
 
 ### Iteration 1
 
-- Earlier finding: [P1] the hero demonstrated primary guides, diagonals, and safe frames as five stackable peers, conflicting with comments 1–5.
-- Fix made: removed diagonal and safe-frame controls/layers and changed the three remaining primary guides to single-selection behavior.
-- Post-fix evidence: browser interaction returned `selected: [golden]` and then `selected: [center]`, with the visible overlay list matching exactly one selected guide.
+- Finding: the usage steps were displayed as three horizontal rows.
+- Fix: restored a three-column grid and moved each step’s number, title, and description into a compact vertical stack within its column.
 
 ### Iteration 2
 
-- Earlier finding: [P1] usage instructions and creator support were duplicated in standalone sections, while the product strip contained generic benefits instead of the requested information.
-- Fix made: moved the three-step instructions into the blue product region as a vertical list; replaced proof statements with verified compatibility catalogs; merged creator support into the footer.
-- Post-fix evidence: DOM verification reports two main sections, three usage steps, two catalog groups, zero standalone support sections, and one footer support block.
+- Finding: visible group labels forced the ratio and primary-guide buttons onto separate rows.
+- Fix: visually hid the accessible legends and used a single flex row with the ratio group pinned left and the guide group pinned right.
 
 No remaining P0, P1, or P2 findings.
-
-## Primary interactions tested
-
-- Switched from rule of thirds to golden ratio and confirmed only the golden-ratio layer remained visible.
-- Switched from golden ratio to center lines and confirmed only the center-line layer remained visible.
-- Confirmed diagonal and safe-frame demo controls do not exist.
-- Switched between Simplified Chinese and English and verified the revised controls, steps, and catalogs.
-- Checked navigation targets, page width, and browser console warnings/errors.
-
-## Follow-up polish
-
-- No P3 follow-up is required for the annotated scope.
 
 final result: passed
