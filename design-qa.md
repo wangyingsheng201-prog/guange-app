@@ -41,6 +41,12 @@ The desktop first view now contains the brand, two-line headline, download CTA, 
 - Fix made: added `min-width: 0` to the hero copy and a smaller mobile optical size for the English heading.
 - Post-fix evidence: browser measurements report viewport width 390, document width 390, and two 34.32 px single-line English title spans.
 
+### Iteration 2
+
+- Earlier finding: [P1] the first live reload returned the new HTML with a cached copy of the previous stylesheet, which could temporarily mix new components with old styling.
+- Fix made: versioned the stylesheet and module URLs in `index.html` so GitHub Pages requests the matching new assets immediately.
+- Post-fix evidence: the live page reports the new `#f7f7f7` body background, six ratio controls, five overlay controls, and no changelog or QR container.
+
 No remaining P0, P1, or P2 findings.
 
 ## Primary interactions tested
