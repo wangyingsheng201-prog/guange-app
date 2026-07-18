@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f3f0e7" />
+    <meta name="description" content="观格 GuanGe：免费、免安装的 Windows 画面构图参考助手。" />
+    <meta property="og:title" content="观格 GuanGe · 画面构图参考助手" />
+    <meta property="og:description" content="看懂一帧画面，从参考线开始。" />
+    <link rel="icon" href="./assets/guange-icon.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>观格 GuanGe · 画面构图参考助手</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">跳到主要内容</a>
+    <div class="page-grid" aria-hidden="true">
+      <span class="grid-v grid-v-a"></span><span class="grid-v grid-v-b"></span>
+      <span class="grid-h grid-h-a"></span><span class="grid-h grid-h-b"></span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="GuanGe home">
+        <img src="./assets/guange-icon.png" alt="" width="48" height="48" />
+        <span><strong>观格</strong> GuanGe</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n="menu">菜单</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="#features" data-i18n="navFeatures">功能</a>
+        <a href="#frames" data-i18n="navFrames">画幅与构图</a>
+        <a href="#updates" data-i18n="navUpdates">更新日志</a>
+      </nav>
+      <div class="language-switch" aria-label="Language">
+        <button type="button" data-lang="zh-CN" class="is-active">简体中文</button>
+        <span aria-hidden="true">|</span>
+        <button type="button" data-lang="en-US">English</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="productType">画面构图参考助手</p>
+          <h1 data-i18n="heroTitle">看懂一帧画面，<br />从参考线开始。</h1>
+          <p class="hero-lede" data-i18n="heroLead">为电影分析、摄影练习与视频创作而设计。</p>
+          <a class="download-button" href="https://github.com/wangyingsheng201-prog/guange-app/releases/download/v3.8.0/GuanGe-3.8-win-x64-portable.zip" data-download>
+            <strong data-i18n="download">免费下载 Windows 版</strong>
+            <span data-i18n="portable">便携 ZIP · 无需安装 · 删除即卸载</span>
+          </a>
+          <p class="hero-meta" data-i18n="freeBy">免费使用 · 由 Phily 创作</p>
+          <p class="hero-version">Windows 10/11 · v3.8.0</p>
+        </div>
+
+        <div class="hero-visual" aria-label="Composition guide demonstration">
+          <img src="./assets/guange-hero-brutalist.png" alt="" />
+          <div class="guide guide-thirds" aria-hidden="true">
+            <span class="v one"></span><span class="v two"></span>
+            <span class="h one"></span><span class="h two"></span>
+          </div>
+          <div class="crop-marks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div class="guide-controls" role="group" aria-label="Composition overlay">
+            <button type="button" data-guide="thirds" class="is-selected" data-i18n="thirds">九宫格</button>
+            <button type="button" data-guide="safe" data-i18n="safeFrame">安全框</button>
+            <button type="button" data-guide="diagonal" data-i18n="diagonal">对角线</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="feature-band" aria-label="Product benefits">
+        <div><b>01</b><strong data-i18n="feature1Title">多种画幅</strong><span data-i18n="feature1Body">预设主流电影与常见画幅比例</span></div>
+        <div><b>02</b><strong data-i18n="feature2Title">专业参考线</strong><span data-i18n="feature2Body">构图、三分法、九宫格等辅助线</span></div>
+        <div><b>03</b><strong data-i18n="feature3Title">高度自定义</strong><span data-i18n="feature3Body">线条颜色、粗细、透明度自由调节</span></div>
+        <div><b>04</b><strong data-i18n="feature4Title">高效快捷键</strong><span data-i18n="feature4Body">轮巡切换，专注创作流程</span></div>
+        <div><b>05</b><strong data-i18n="feature5Title">便携免安装</strong><span data-i18n="feature5Body">解压即用，删除即卸载</span></div>
+      </section>
+
+      <section class="product-proof section-shell">
+        <div class="proof-copy">
+          <p class="section-label" data-i18n="productShot">产品实拍</p>
+          <h2 data-i18n="proofTitle">轻盈的工具，<br />可靠的参考。</h2>
+          <p data-i18n="proofBody">简洁直观的界面，专注于提供准确的构图参考与画幅预览。</p>
+          <ul>
+            <li data-i18n="proof1">参考线置顶显示，鼠标点击穿透</li>
+            <li data-i18n="proof2">自定义全局快捷键与截图目录</li>
+            <li data-i18n="proof3">截图包含画面和全部构图辅助线</li>
+          </ul>
+        </div>
+        <figure class="interface-frame">
+          <img src="./assets/guange-interface.png" alt="GuanGe composition guide control panel" loading="lazy" />
+        </figure>
+      </section>
+
+      <section id="frames" class="frame-section">
+        <div class="section-shell">
+          <div class="section-heading">
+            <div><p class="section-label" data-i18n="framesLabel">画幅与构图</p><h2 data-i18n="framesTitle">用比例，重新阅读画面。</h2></div>
+            <p data-i18n="framesBody">预设多种画幅比例，覆盖电影、视频与摄影常用格式。</p>
+          </div>
+          <div class="ratio-grid">
+            <figure style="--ratio: 2.39 / 1"><div class="ratio-image"><img src="./assets/guange-hero-brutalist.png" alt="" loading="lazy" /><span class="mini-grid"></span></div><figcaption><b>2.39:1</b><span data-i18n="cinemascope">宽银幕</span></figcaption></figure>
+            <figure style="--ratio: 1.85 / 1"><div class="ratio-image"><img src="./assets/guange-hero-brutalist.png" alt="" loading="lazy" /><span class="mini-grid"></span></div><figcaption><b>1.85:1</b><span data-i18n="widescreen">影院宽屏</span></figcaption></figure>
+            <figure style="--ratio: 16 / 9"><div class="ratio-image"><img src="./assets/guange-hero-brutalist.png" alt="" loading="lazy" /><span class="mini-grid"></span></div><figcaption><b>16:9</b><span data-i18n="commonScreen">常用屏幕</span></figcaption></figure>
+            <figure style="--ratio: 4 / 3"><div class="ratio-image"><img src="./assets/guange-hero-brutalist.png" alt="" loading="lazy" /><span class="mini-grid"></span></div><figcaption><b>4:3</b><span data-i18n="classic">经典画幅</span></figcaption></figure>
+            <figure style="--ratio: 3 / 2"><div class="ratio-image"><img src="./assets/guange-hero-brutalist.png" alt="" loading="lazy" /><span class="mini-grid"></span></div><figcaption><b>3:2</b><span data-i18n="photography">摄影</span></figcaption></figure>
+            <figure style="--ratio: 1 / 1"><div class="ratio-image"><img src="./assets/guange-hero-brutalist.png" alt="" loading="lazy" /><span class="mini-grid"></span></div><figcaption><b>1:1</b><span data-i18n="square">方形</span></figcaption></figure>
+            <figure style="--ratio: 9 / 16"><div class="ratio-image"><img src="./assets/guange-hero-brutalist.png" alt="" loading="lazy" /><span class="mini-grid"></span></div><figcaption><b>9:16</b><span data-i18n="portrait">竖屏</span></figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="workflow section-shell">
+        <p class="section-label" data-i18n="howLabel">使用方法</p>
+        <h2 data-i18n="howTitle">三步开始拆解画面。</h2>
+        <ol>
+          <li><span>01</span><div><strong data-i18n="step1Title">下载并解压</strong><p data-i18n="step1Body">无需安装程序，不写入不必要的系统组件。</p></div></li>
+          <li><span>02</span><div><strong data-i18n="step2Title">选择参考线</strong><p data-i18n="step2Body">从画幅、构图线、安全框和对角线中自由组合。</p></div></li>
+          <li><span>03</span><div><strong data-i18n="step3Title">播放并分析</strong><p data-i18n="step3Body">参考线不拦截鼠标，正常操作播放器并随时截图。</p></div></li>
+        </ol>
+      </section>
+
+      <section id="updates" class="updates section-shell">
+        <div><p class="section-label" data-i18n="updatesLabel">更新日志</p><h2 data-i18n="updatesTitle">持续打磨，保持轻量。</h2></div>
+        <details open><summary><span>v3.8.0</span><time datetime="2026-07-18">2026-07-18</time></summary><p data-i18n="update38">新增截图快门与闪屏反馈、画幅和构图线中央提示，以及完整的简体中文与英文界面。</p></details>
+        <details><summary><span>v3.7.0</span><time datetime="2026-07-16">2026-07-16</time></summary><p data-i18n="update37">安全框恢复为宽度和高度分别按当前画幅百分比缩放。</p></details>
+      </section>
+
+      <section class="support-section section-shell">
+        <div class="support-copy">
+          <p class="section-label" data-i18n="supportLabel">支持作者</p>
+          <h2 data-i18n="supportTitle">如果观格帮助到了你。</h2>
+          <p data-i18n="supportBody">观格永久免费。你的赞赏会支持它继续更新，也欢迎把意见和建议告诉 Phily。</p>
+          <a href="mailto:xingheyaoshi@163.com">xingheyaoshi@163.com</a>
+        </div>
+        <div class="support-codes">
+          <figure><img src="./assets/alipay-support.jpg" alt="Alipay support QR code" loading="lazy" /><figcaption data-i18n="alipay">支付宝赞赏</figcaption></figure>
+          <figure><img src="./assets/wechat-support.jpg" alt="WeChat support QR code" loading="lazy" /><figcaption data-i18n="wechat">微信赞赏</figcaption></figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="brand footer-brand"><img src="./assets/guange-icon.png" alt="" width="36" height="36" /><span><strong>观格</strong> GuanGe</span></div>
+      <p>© 2026 Phily · <a href="mailto:xingheyaoshi@163.com">xingheyaoshi@163.com</a></p>
+      <p><span data-i18n="privacy">仅记录匿名访问量与下载次数，不收集个人资料。</span> <a href="https://github.com/wangyingsheng201-prog/guange-app/graphs/traffic" target="_blank" rel="noopener" data-i18n="stats">查看统计</a></p>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
